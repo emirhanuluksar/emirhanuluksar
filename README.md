@@ -60,7 +60,7 @@ I’ve led complex projects for clients such as Anadolu Efes and DHMİ, building
 
 ## 💼 Professional Experience
 
-### [Digital HAT] — Co-Founder & Team Lead (Jan 2024 - Present)  
+### [Digital HAT](https://dgtalhat.com/en) — Co-Founder & Team Lead (Jan 2024 - Present)  
 - Led full-cycle development of **SafeWorks360**, a comprehensive Occupational Health & Safety platform for Anadolu Efes, including document, visitor, contractor, transport, and risk management.  
 - Architected and implemented **UstaHocam**, an AI-powered education platform with live lessons, tests, performance tracking, and personalized learning paths using modern frontend and backend tech.  
 - Directed projects such as event ticketing systems, HR management, and inventory solutions with microservice architecture and cloud deployment.
