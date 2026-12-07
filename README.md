@@ -6,6 +6,12 @@
 ---
 
 <p align="center">
+  <a href="https://dgtalhat.com/en" target="_blank" rel="noopener noreferrer">
+    <img alt="Digital HAT Website" src="https://img.shields.io/badge/Digital_HAT-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://dgtalhat.com/en/tools" target="_blank" rel="noopener noreferrer">
+    <img alt="12 Free Engineering Tools" src="https://img.shields.io/badge/12_Free_Tools-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/emirhanuluksar/" target="_blank" rel="noopener noreferrer">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -27,6 +33,19 @@ I’ve led complex projects for clients such as Anadolu Efes and DHMİ, building
 
 ---
 
+## Platforms & Open Engineering Tools
+
+- **[Digital HAT](https://dgtalhat.com/en)** — Enterprise software engineering, custom B2B SaaS, AI automation, managed cloud & Technical SEO / AI GEO.
+- **[12 Free Online Engineering Tools](https://dgtalhat.com/en/tools)** — Zero-login, privacy-first browser & live network utilities:
+  - [Live Technical SEO & AI GEO Auditor (`llms.txt` / JSON-LD)](https://dgtalhat.com/en/tools/seo-geo-kontrol)
+  - [Software, Web & AI Project Cost & Timeline Calculator](https://dgtalhat.com/en/tools/proje-maliyet-hesaplayici)
+  - [OHS 5x5 & Fine-Kinney Risk Matrix + Permit-to-Work (PTW)](https://dgtalhat.com/en/tools/isg-risk-matrisi)
+  - [Live SSL/TLS 1.3, DNS/SPF/DMARC & Uptime/TTFB Diagnostics](https://dgtalhat.com/en/tools/ssl-checker)
+- **[HADID Programming Language](https://dgtalhat.com/en/hadid)** — Bilingual native systems language (C17 backend), browser IDE & developer academy.
+- **[Enterprise SaaS Ecosystem](https://dgtalhat.com/en/products)** — DHOHS360 (OHS & Contractor Compliance), MIZAN (Participation Finance), DHRevora, DHWatchdog & [Digital HAT ID (Passkey SSO)](https://dgtalhat.com/en/digitalhat-id).
+
+---
+
 ## 🚀 Technologies & Tools
 
 | Backend                         | Frontend                        | Messaging & Scheduling             | Databases                   | DevOps & Others              |
@@ -41,7 +60,7 @@ I’ve led complex projects for clients such as Anadolu Efes and DHMİ, building
 
 ## 💼 Professional Experience
 
-### Digital HAT — Co-Founder & Team Lead (Jan 2024 - Present)  
+### [Digital HAT] — Co-Founder & Team Lead (Jan 2024 - Present)  
 - Led full-cycle development of **SafeWorks360**, a comprehensive Occupational Health & Safety platform for Anadolu Efes, including document, visitor, contractor, transport, and risk management.  
 - Architected and implemented **UstaHocam**, an AI-powered education platform with live lessons, tests, performance tracking, and personalized learning paths using modern frontend and backend tech.  
 - Directed projects such as event ticketing systems, HR management, and inventory solutions with microservice architecture and cloud deployment.
